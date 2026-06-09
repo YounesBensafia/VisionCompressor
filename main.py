@@ -1,6 +1,6 @@
 import sys
-from PyQt6.QtWidgets import (QApplication)
-from src.models.block_matching_gui import BlockMatchingGUI
+from PyQt6.QtWidgets import QApplication
+from visioncompressor.gui.main_window import BlockMatchingGUI
 
 
 def main():
